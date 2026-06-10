@@ -1,0 +1,39 @@
+{
+  "name": "solana-rent-sweeper",
+  "version": "1.0.0",
+  "description": "Production-grade Solana rent sweeper for closing empty token accounts and consolidating SOL",
+  "main": "sweeper.ts",
+  "scripts": {
+    "start": "npx ts-node sweeper.ts",
+    "sweep": "npx ts-node sweeper.ts",
+    "build": "tsc",
+    "dev": "npx ts-node --watch sweeper.ts",
+    "add-wallet": "npx ts-node wallet-agent.ts",
+    "test-wallet-agent": "npx ts-node test-wallet-agent.ts"
+  },
+  "keywords": [
+    "solana",
+    "spl-token",
+    "rent",
+    "sweeper",
+    "blockchain",
+    "crypto"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.87.6",
+    "@solana/spl-token": "^0.3.11",
+    "dotenv": "^16.3.1",
+    "bs58": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/bs58": "^4.0.4",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
